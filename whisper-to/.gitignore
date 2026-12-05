@@ -1,0 +1,5 @@
+switchboard/queue/
+switchboard/delivered/
+switchboard/failed/
+switchboard/HEARTBEAT.txt
+switchboard/ALERTS.log
